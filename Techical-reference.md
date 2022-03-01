@@ -1,0 +1,5 @@
+* This project is build with **Jekyll**. [quickstart here](https://jekyllrb.com/docs/)
+* This project is managed with **Github**. [quickstart here](https://docs.github.com/en/get-started/quickstart)
+* Work with issues with **Github** [here](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue)
+* Use Markdown languages [definition](https://www.markdownguide.org/getting-started/)
+* Transform google docs in markdown [here](https://www.markdownguide.org/tools/google-docs-to-markdown/)
