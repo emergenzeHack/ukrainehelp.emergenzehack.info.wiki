@@ -91,7 +91,7 @@ If you have a Facebook profile:
 Share our facebook group and invite your contacts to join and to put “like” on the page
 Join the group and report the initiatives that you consider useful
 
-https://www.facebook.com/groups/covid19italia/?source_id=105297061095370 )
+https://www.facebook.com/groups/449673436901610/?multi_permalinks=449744700227817&notif_id=1646171005442787&notif_t=group_post_no_comment&ref=notif 
 
 If you are part of groups and communities, share and explain europehelp.info project. More we are, more information is spread.
 
@@ -111,9 +111,10 @@ Can I know more about who is working on this project?
 
 Thanks for asking! We are glad to introduce ourselves. In this kind of projects, behind the scenes, there are many volunteers. People with a body, skills, passions and will to use part of their time (sometimes quite a lot!) and their abilities to do something useful.
 
-europehelp.info experience, in particular, partly originates in a similar project following infos, initiatives, news related to the Central Italy earthquake of 2016.
+europehelp.info experience, in particular, partly originates in a similar project following infos, initiatives, news related to the Central Italy earthquake of 2016
 
 You can have a look here : https://terremotocentroitalia.info/
+
 and from https://www.covid19italia.help
 
 As occurred for terremotocentroitalia, this project is supported by ActionAid Italy through the activities of its staff, activists and partners on projects all over the Italian territory.
