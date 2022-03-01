@@ -1,7 +1,7 @@
-How it works?
+## How it works?
 Frequently asked questions
 
-What’s, precisely, this project ?
+## What’s, precisely, this project ?
 
 Most likely it’s easier to try and use it rather than to explain it !
 
@@ -13,11 +13,11 @@ It’s a no-profit project managed by volunteers.
 
 It’s a community. You too can be involved and participate.
 
-Who are the beneficiaries interested in it ?
+## Who are the beneficiaries interested in it ?
 
 All people involved in the emergency looking for news on initiatives, on official sources, verified information, fundraising and much more. So, most probably, this could be a matter of interest for you too.
 
-What can you do?
+## What can you do?
 
 Here you can :
 
@@ -31,17 +31,17 @@ report initiatives on this issue
 
 discuss about this issue
 
-Why?
+## Why?
 
 During this period of emergency everyone is confused. Often it’s difficult to find out useful and relevant information. There are so many initiatives supporting people that is it likely to get lost in the middle of the infos and there is a risk of having activities under-estimated. This project aggregates, verifies and get them easier to be consulted. It divides them according to the type/category and geographical location.
 
 The most beautiful aspect of it is that you can directly participate with your reports.
 
-What’s the purpose of reporting?
+## What’s the purpose of reporting?
 
 In this period, a person could be in need of goods, services, initiatives that you know, but other people don’t. Reporting leads to have information easily accessible and support the community. For this reason it is important to share infos and put them on the net. Information is a public good.
 
-Which kind of information I can find and report?
+## Which kind of information I can find and report?
 
 Institutional sources – official infos and news on the emergency
 
@@ -72,7 +72,7 @@ Entertainment for children – do you know activities and initiatives regarding 
 Psychological support – report all services related to psy support operating in this period of emergency
 ....
 
-How can I provide a report?
+## How can I provide a report?
 
 Here below the instructions, step by step:
 
