@@ -1,4 +1,4 @@
-Welcome to the europehelp.info wiki!
+Welcome to our wiki!
 
 This is a community based on social media, born with the purpose of sharing useful and verified information in emergency.
 
