@@ -133,7 +133,7 @@ Aggregate the contents. Contents are not necessarily structures and come from di
 
 OPEN data. All details received are public and accessible with open licences. As we have to aggregate, structure the infos, giving access to data leads to further develop the service. There is an added value in it.
 
-Distribute the infos. Oeìpen data can easily be transformed in new useful information. How? Through a service. Which one ? Use your fantasy and look for tools that could be easily be shared. For instance, Covid19Italia.help has a site, a Twitter profile, a Facebook page, a Facebook group, Instagram, a Telegram channel. From these sources everyone can share the reports.
+Distribute the infos. Open data can easily be transformed in new useful information. How? Through a service. Which one ? Use your fantasy and look for tools that could be easily be shared. For instance, this project has a site, a Twitter profile, a Facebook page, a Facebook group, Instagram, a Telegram channel. From these sources everyone can share the reports.
 
 All of his can be reused in the future and improved.
 
