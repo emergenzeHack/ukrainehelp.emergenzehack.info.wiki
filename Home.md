@@ -445,7 +445,7 @@ Let's execute, always in the folder `covid19italia`:
 
 ```sh
 
-bundle exec jekyll serves
+bundle exec jekyll serve
 
 ```
 
@@ -469,8 +469,15 @@ bundle exec jekyll build
 ```
 
 
-### Troubleshooting errors
+### Troubleshooting
 
+### to update environment if some gem is changed
+
+```sh
+
+bundle update
+
+```
 
 #### To open the site from another computer on the network
 
@@ -478,7 +485,7 @@ If you run the site on a machine running Linux and developed under Windows you h
 
 ```sh
 
-bundle exec jekyll serves -H 0.0.0.0
+bundle exec jekyll serve -H 0.0.0.0
 
 ```
 
