@@ -22,7 +22,6 @@ Github repositories we are using are the following ones :
 *   [Here](https://github.com/emergenzeHack/europehelp.info) This one for the website development
 *   [Here](https://github.com/emergenzeHack/europehelp.info_segnalazioni) This one for collecting and controlling the reports.
 *   [Here](https://github.com/emergenzeHack/europehelp.info_data) This one in order to archive the open data we created
-*   [Here](https://github.com/emergenzeHack/europehelp.info_form) This one for the development of the reporting forms
 
 
 
